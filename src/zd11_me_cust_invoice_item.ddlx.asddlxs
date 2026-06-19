@@ -1,0 +1,54 @@
+@Metadata.layer: #CORE
+annotate entity ZD11_C_CUST_INVOICE_ITEM
+    with
+{
+    @UI.lineItem: [{ position: 10, importance: #HIGH }]
+    @UI.selectionField: [{ position: 10 }]
+    CompanyCode;
+
+    @UI.lineItem: [{ position: 20, importance: #HIGH }]
+    @UI.selectionField: [{ position: 20 }]
+    AccountingDocument;
+
+    @UI.lineItem: [{ position: 30 }]
+    @UI.selectionField: [{ position: 30 }]
+    FiscalYear;
+
+    @UI.lineItem: [{ position: 40, importance: #HIGH }]
+    AccountingDocumentItem;
+
+    @UI.lineItem: [{ position: 50 }]
+    Ledger;
+
+    @UI.lineItem: [{ position: 60 }]
+    LedgerGLLineItem;
+
+    @UI.lineItem: [{ position: 70 }]
+    SourceLedger;
+
+    @UI.lineItem: [{ position: 80, importance: #HIGH }]
+    @UI.selectionField: [{ position: 40 }]
+    GLAccount;
+
+    @UI.hidden: true
+    TransactionCurrency;
+
+    @UI.lineItem: [{ position: 90, importance: #HIGH }]
+    AmountInTransactionCurrency;
+
+    @UI.lineItem: [{ position: 100 }]
+    @UI.selectionField: [{ position: 50 }]
+    Customer;
+
+    @UI.lineItem: [{ position: 110 }]
+    TaxCode;
+
+    @UI.lineItem: [{ position: 120 }]
+    @UI.selectionField: [{ position: 60 }]
+    CostCenter;
+
+    @UI.lineItem: [{ position: 130 }]
+    @UI.selectionField: [{ position: 70 }]
+    ProfitCenter;
+
+}

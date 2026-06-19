@@ -1,0 +1,13 @@
+projection;
+strict ( 2 );
+
+define behavior for ZD11_C_CUST_INOVICE //alias <alias_name>
+{
+  use create;
+  use update;
+  use delete;
+  side effects
+  {
+    field AccountingDocument affects field Attachment;
+  }
+}

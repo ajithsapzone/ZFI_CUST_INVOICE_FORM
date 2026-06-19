@@ -1,0 +1,27 @@
+unmanaged implementation in class zbp_d11_i_cust_invoice_header unique;
+strict ( 2 );
+
+define behavior for ZD11_I_CUST_INVOICE_HEADER //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) CompanyCode, AccountingDocument, FiscalYear;
+  association _item { create; }
+}
+
+define behavior for ZD11_I_CUST_INVOICE_ITEM //alias <alias_name>
+//late numbering
+lock dependent by _header
+authorization dependent by _header
+//etag master <field_name>
+{
+  update;
+  delete;
+  field ( readonly ) CompanyCode, AccountingDocument, FiscalYear, AccountingDocumentItem, Ledger, LedgerGLLineItem, SourceLedger;
+  association _header;
+}

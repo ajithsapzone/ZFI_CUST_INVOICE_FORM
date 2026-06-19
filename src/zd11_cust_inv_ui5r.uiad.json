@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Customer Invoice Display FB70",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Customer Invoice"
+  },
+  "ui5AppDetails": {
+    "appId": "zd11_cust_invoice_display"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_4C5392E9359D771E57381ED0F563D4C39E5D6370_TM",
+    "semanticObject": "CustomerInvoice",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_4C5392E9359D771E57381ED0F563D4C39E5D6370_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Customer Invoice"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definiton for Cust Invoice'
+define service ZD11_SD_CUST_INVOICE {
+  expose ZD11_C_CUST_INOVICE as CustomerInvoice;
+}

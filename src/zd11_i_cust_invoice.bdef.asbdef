@@ -1,0 +1,15 @@
+unmanaged implementation in class zbp_d11_i_cust_invoice unique;
+strict ( 2 );
+
+define behavior for ZD11_I_CUST_INVOICE //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+etag master PostingDate
+{
+  create ( authorization : global );
+  update;
+  delete;
+
+  field ( readonly ) CompanyCode, AccountingDocument, FiscalYear; //AccountingDocumentItem;
+}

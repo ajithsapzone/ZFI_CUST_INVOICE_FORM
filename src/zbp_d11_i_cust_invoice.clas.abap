@@ -1,0 +1,5 @@
+CLASS zbp_d11_i_cust_invoice DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zd11_i_cust_invoice.
+ENDCLASS.
+
+CLASS zbp_d11_i_cust_invoice IMPLEMENTATION.
+ENDCLASS.

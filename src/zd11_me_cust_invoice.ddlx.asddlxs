@@ -1,0 +1,204 @@
+@Metadata.layer: #CORE
+
+@UI.headerInfo: {
+    typeName:       'Supplier Invoice',
+    typeNamePlural: 'Supplier Invoices',
+    title: {
+        type: #STANDARD,
+        value: 'AccountingDocument'
+    },
+    description: {
+        type: #STANDARD,
+        value: 'CompanyCode'
+    }
+}
+
+@Search.searchable: true
+annotate entity ZD11_C_CUST_INOVICE with
+{
+  @UI.facet: [{
+    id:       'GeneralInformation',
+    purpose:  #STANDARD,
+    type:     #IDENTIFICATION_REFERENCE,
+    label:    'General Information',
+    position: 10
+  }]
+
+
+  @UI: {
+  lineItem:       [{ position: 10, importance: #HIGH, label: 'Accounting Document' }],
+  selectionField: [{ position: 10 }],
+  identification: [{ position: 10, label: 'Accounting Document' }]
+  }
+  @EndUserText.label: 'Accounting Document'
+  @Search.defaultSearchElement: true
+
+  AccountingDocument;
+
+  @UI: {
+  lineItem:       [{ position: 20, importance: #HIGH, label: 'Company Code' }],
+  selectionField: [{ position: 20 }],
+  identification: [{ position: 20, label: 'Company Code' }]
+  }
+  @EndUserText.label: 'Company Code'
+  @Search.defaultSearchElement: true
+  CompanyCode;
+
+
+  @UI: {
+  lineItem:       [{ position: 30, importance: #HIGH, label: 'Fiscal Year' }],
+  selectionField: [{ position: 30 }],
+  identification: [{ position: 30, label: 'Fiscal Year' }]
+  }
+  @EndUserText.label: 'Fiscal Year'
+  @Search.defaultSearchElement: true
+
+  FiscalYear;
+
+  //  @UI: {
+  //  lineItem:       [{ position: 40, importance: #HIGH, label: 'Accounting Document Item' }],
+  //  identification: [{ position: 40, label: 'Accounting Document Item' }]
+  //  }
+  //  @EndUserText.label: 'Accounting Document Item'
+  //
+  //  AccountingDocumentItem;
+
+  @UI: {
+  lineItem:       [{ position: 50, importance: #HIGH, label: 'Accounting Document Type' }],
+  identification: [{ position: 50, label: 'Accounting Document Type' }]
+  }
+  @EndUserText.label: 'Accounting Document Type'
+
+  AccountingDocumentType;
+
+  @UI: {
+  lineItem:       [{ position: 60, importance: #HIGH, label: 'Document Date' }],
+  identification: [{ position: 60, label: 'Document Date' }]
+  }
+  @EndUserText.label: 'Document Date'
+
+  DocumentDate;
+  @UI: {
+    lineItem:     [{ position: 70, importance: #HIGH, label: 'Posting Date' }],
+  identification: [{ position: 70, label: 'Posting Date' }]
+  }
+  @EndUserText.label: 'Posting Date'
+
+  PostingDate;
+
+  @UI: {
+  lineItem:       [{ position: 80, importance: #HIGH, label: 'Transaction Currency' }],
+  identification: [{ position: 80, label: 'Transaction Currency' }]
+  }
+  @EndUserText.label: 'Transaction Currency'
+
+  TransactionCurrency;
+
+  @UI: {
+  identification: [{ position: 90, label: 'Reference1 in Doc Header' }]
+  }
+  @EndUserText.label: 'Reference1 in Doc Header'
+
+  Reference1InDocumentHeader;
+  @UI: {
+  identification: [{ position: 100, label: 'Accounting Document Header Text' }]
+  }
+  @EndUserText.label: 'Accounting Document Header Text'
+
+  AccountingDocumentHeaderText;
+
+  @UI: {
+  lineItem:       [{ position: 110, importance: #HIGH, label: 'Accounting Doc Created By User' }],
+  identification: [{ position: 110, label: 'Accounting Doc Created By User' }]
+  }
+  @EndUserText.label: 'Accounting Doc Created By User'
+
+  AccountingDocCreatedByUser;
+
+  @UI: {
+  lineItem:       [{ position: 120, importance: #HIGH, label: 'Net Amount is Posted' }],
+  identification: [{ position: 120, label: 'Net Amount is Posted' }]
+  }
+  @EndUserText.label: 'Net Amount is Posted'
+
+  NetAmountIsPosted;
+
+  @UI: {
+  //lineItem:       [{ position: 130, importance: #HIGH, label: 'Tax Base Amount is Net Amount' }],
+  identification: [{ position: 130, label: 'Tax Base Amount is Net Amount' }]
+  }
+  @EndUserText.label: 'Tax Base Amount is Net Amount'
+
+  TaxBaseAmountIsNetAmount;
+  //  @UI: {
+  //  lineItem:       [{ position: 140, importance: #HIGH, label: 'GL Account' }],
+  //  identification: [{ position: 140, label: 'GL Account' }]
+  //  }
+  //  @EndUserText.label: 'GL Account'
+  //
+  //  GLAccount;
+  //  @UI: {
+  //  lineItem:       [{ position: 150, importance: #HIGH, label: 'Amount In Transaction Currency' }],
+  //  identification: [{ position: 150, label: 'Amount In Transaction Currency' }]
+  //  }
+  //  @EndUserText.label: 'Amount In Transaction Currency'
+  //
+  //  AmountInTransactionCurrency;
+  //
+  //  @UI: {
+  //  lineItem:       [{ position: 160, importance: #HIGH, label: 'Customer' }],
+  //  identification: [{ position: 160, label: 'Customer' }]
+  //  }
+  //  @EndUserText.label: 'Customer'
+  //
+  //  Customer;
+
+  //  @UI: {
+  //  lineItem:       [{ position: 170, importance: #HIGH, label: 'Tax Code' }],
+  //  identification: [{ position: 170, label: 'Tax Code' }]
+  //  }
+  //  @EndUserText.label: 'Tax Code'
+  //
+  //  TaxCode;
+
+  //  @UI: {
+  //  lineItem:       [{ position: 180, importance: #HIGH, label: 'Cost Center' }],
+  //  identification: [{ position: 180, label: 'Cost Center' }]
+  //  }
+  //  @EndUserText.label: 'Cost Center'
+  //
+  //  CostCenter;
+
+  //  @UI: {
+  //  lineItem:       [{ position: 190, importance: #HIGH, label: 'Profit Center' }],
+  //  identification: [{ position: 190, label: 'Profit Center' }]
+  //  }
+  //  @EndUserText.label: 'Profit Center'
+  //
+  //  ProfitCenter;
+
+  @UI: {
+  //lineItem:       [{ position: 200, importance: #HIGH, label: 'File Name' }],
+  identification: [{ position: 200, label: 'File Name' }]
+  }
+  @EndUserText.label: 'File Name'
+
+  FileName;
+
+  @UI: {
+  // lineItem:       [{ position: 210, importance: #HIGH, label: 'MimeType' }],
+  identification: [{ position: 210, label: 'MimeType' }]
+  }
+  @EndUserText.label: 'MimeType'
+
+  MimeType;
+
+  @UI: {
+  //  lineItem:       [{ position: 300, importance: #HIGH, label: 'Attachment' }],
+  identification: [{ position: 300, label: 'Attachment' }]
+  }
+  @EndUserText.label: 'Attachment'
+
+  Attachment;
+
+}

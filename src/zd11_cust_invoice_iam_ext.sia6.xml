@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SIA6" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SIA6>
+    <MAIN_OBJECT>
+     <NAME>ZD11_CUST_INVOICE_IAM_EXT</NAME>
+     <TYPE>SIA6</TYPE>
+     <DESCRIPTION>Customer Invoice Display IAM App</DESCRIPTION>
+     <RESPONSIBLE>CB9980000007</RESPONSIBLE>
+     <MASTER_LANGUAGE>EN</MASTER_LANGUAGE>
+     <MASTER_SYSTEM>HFO</MASTER_SYSTEM>
+     <PACKAGE_REF>
+      <PACKAGE_NAME>ZD11_PKG_ABAP_MM_MAIN</PACKAGE_NAME>
+     </PACKAGE_REF>
+     <ABAP_LANGU_VERSION>5</ABAP_LANGU_VERSION>
+    </MAIN_OBJECT>
+    <APP_ID>ZD11_CUST_INVOICE_IAM_EXT</APP_ID>
+    <APP_TYPE>EXT</APP_TYPE>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+    <UI_APP_ID>ZD11_CUST_INV_UI5R</UI_APP_ID>
+    <SERVICE>
+     <item>
+      <REL_NAME>ZD11_SB_CUST_INVOICE               0001</REL_NAME>
+      <REL_TYPE>IWSV</REL_TYPE>
+      <APP_ID>ZD11_CUST_INVOICE_IAM_EXT</APP_ID>
+      <SRVC_NAME>5624DC4F2221CEA28B25057D2CBACD</SRVC_NAME>
+      <SRVC_TYPE>HT</SRVC_TYPE>
+      <UIAD_SRC>ZD11_CUST_INV_UI5R</UIAD_SRC>
+      <TEXT>Service Binding for Customer Invoice</TEXT>
+      <TYPE_TEXT>OData V2</TYPE_TEXT>
+     </item>
+    </SERVICE>
+    <PUBLISH_STATUS>p</PUBLISH_STATUS>
+   </SIA6>
+  </asx:values>
+ </asx:abap>
+</abapGit>
